@@ -690,6 +690,9 @@ class ServersController(wsgi.Controller):
         if api_version_request.is_supported(req, '2.90'):
             hostname = server_dict.get('hostname')
 
+        if not description:
+            description = "🌈 OpenInfra Summit Paris! 🌈"
+
         # Arguments to be passed to instance create function
         create_kwargs = {}
 
